@@ -1,0 +1,5 @@
+node_modules/
+runs.jsonl
+.agent/
+*.log
+.DS_Store

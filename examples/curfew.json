@@ -1,0 +1,12 @@
+{
+  "for": "8h",
+  "loop": true,
+  "crashLoop": 3,
+  "crashWindow": "60s",
+  "stall": "20m",
+  "budget": 10,
+  "costFile": ".agent/cost.txt",
+  "snapshot": true,
+  "rollback": true,
+  "log": "runs.jsonl"
+}
