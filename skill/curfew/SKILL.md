@@ -55,7 +55,7 @@ The goal: the user wakes to a clean branch of small reviewed commits and a one-s
 For non-Claude loops (Codex, shell fleets, your own scripts), the `curfew` CLI enforces the same limits from the outside:
 
 ```
-curfew --for 8h --loop --crash-loop 3 --snapshot --rollback -- <your agent command>
+curfew run --for 8h --loop --crash-loop 3 --snapshot --rollback -- <your agent command>
 ```
 
 Same idea, external enforcement: hard deadline, crash-loop halt, git snapshot + auto-rollback.

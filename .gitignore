@@ -1,5 +1,7 @@
-node_modules/
-runs.jsonl
-.agent/
+/spec/
+/curfew
+/dist/
 *.log
+runs.jsonl
+.curfew/
 .DS_Store
